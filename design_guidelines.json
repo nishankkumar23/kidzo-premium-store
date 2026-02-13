@@ -1,0 +1,159 @@
+{
+  "brand_identity": {
+    "name": "Kidzo",
+    "core_values": [
+      "Premium Quality",
+      "Emotional Connection",
+      "Safety & Trust",
+      "Playful Warmth"
+    ],
+    "personality": "A boutique international brand that feels like a warm hug. It blends the sophistication of luxury fashion with the joy of childhood and pet companionship.",
+    "target_audience": "Affluent families (Global: US, UK, EU) who view their pets as children and want matching quality for both."
+  },
+  "theme": {
+    "mode": "light",
+    "strategy": "Soft Organic Luxury. Avoid stark white; use creams, beiges, and linens to create warmth. Dark mode is strictly for high-contrast accents, not the main background."
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "primary": "hsl(30 20% 98%)",
+        "secondary": "hsl(30 30% 94%)",
+        "tertiary": "hsl(0 0% 100%)"
+      },
+      "foreground": {
+        "primary": "hsl(0 0% 20%)",
+        "secondary": "hsl(0 0% 40%)",
+        "muted": "hsl(0 0% 60%)"
+      },
+      "accent": {
+        "primary": "hsl(14 70% 65%)",
+        "secondary": "hsl(160 20% 60%)",
+        "tertiary": "hsl(45 80% 85%)"
+      },
+      "border": "hsl(30 10% 85%)"
+    },
+    "usage_rules": [
+      "Use 'Soft Cream' (#FDFBF7) as the main background, not pure white.",
+      "Use 'Muted Terracotta' (#E09F7D) for primary Call-to-Actions (Buttons, Sale Tags).",
+      "Use 'Sage Green' (#8DA399) for Trust Signals (Badges, Guarantees).",
+      "Text should never be pure black (#000000); use 'Soft Charcoal' (#333333).",
+      "Gradients should be extremely subtle, fading from Cream to White, never vibrant color-to-color."
+    ]
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Fraunces, Merriweather, serif",
+      "weight": "600",
+      "style": "Soft Serif",
+      "usage": "All Section Headings (H1-H3). Use typically lower case or Sentence case. Avoid ALL CAPS for headings."
+    },
+    "body": {
+      "font_family": "Manrope, sans-serif",
+      "weight": "400",
+      "style": "Modern Geometric",
+      "usage": "Paragraphs, UI elements, Buttons, Navigation."
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl tracking-tight leading-none",
+      "h2": "text-3xl md:text-5xl tracking-tight",
+      "h3": "text-2xl md:text-3xl",
+      "body": "text-base md:text-lg leading-relaxed",
+      "caption": "text-sm tracking-wide uppercase text-muted-foreground"
+    }
+  },
+  "layout_strategies": {
+    "container": "max-w-[1400px] mx-auto px-6 md:px-12",
+    "spacing": "Generous. Use py-24 or py-32 for section spacing to create luxury breathing room.",
+    "hero": {
+      "style": "Full-screen emotional storytelling. Image focuses on connection (Kid + Dog). Text is minimal, aligned bottom-left or centered with a soft glass blur backdrop.",
+      "components": ["Hero Image", "Soft Overlay", "Floating CTA"]
+    },
+    "grid_system": {
+      "type": "Bento Grid (Asymmetrical)",
+      "rules": "Avoid equal-sized boxes. Mix wide spans (col-span-2) with tall spans (row-span-2) to create visual interest."
+    },
+    "product_cards": {
+      "style": "Clean, Cardless or Minimal Card. Rounded-xl. No heavy borders. Subtle shadow on hover. Image takes up 75% of the card height.",
+      "interactions": "Hover: Image scale (1.05), Quick Add button fades up from bottom."
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-accent-primary text-white rounded-full px-8 py-4 hover:bg-accent-primary/90 transition-all shadow-lg hover:shadow-xl hover:-translate-y-1",
+      "secondary": "bg-white text-foreground border border-border/50 rounded-full px-8 py-4 hover:bg-background-secondary transition-all",
+      "ghost": "text-foreground hover:text-accent-primary underline-offset-4 hover:underline"
+    },
+    "inputs": {
+      "style": "bg-white border-transparent focus:border-accent-primary/50 rounded-lg shadow-sm h-12 px-4 focus:ring-2 focus:ring-accent-primary/20"
+    },
+    "badges": {
+      "style": "rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider bg-white/80 backdrop-blur-md border border-white/20 shadow-sm"
+    },
+    "navigation": {
+      "style": "Sticky, Glassmorphism. bg-white/70 backdrop-blur-xl border-b border-white/20. Logo centered or left. Links uppercase and spaced out."
+    }
+  },
+  "visual_enhancers": {
+    "radius": "rounded-xl or rounded-2xl for all containers. rounded-full for buttons.",
+    "shadows": "shadow-[0_8px_30px_rgb(0,0,0,0.04)] (Soft, diffuse ambient shadows)",
+    "glassmorphism": "backdrop-blur-xl bg-white/60 border border-white/40 (Use for sticky nav, toasts, floating badges)",
+    "icons": "Lucide React (Stroke width: 1.5px for elegance)",
+    "textures": "Subtle grain overlay (opacity-20) on the background to remove digital flatness."
+  },
+  "motion": {
+    "entrance": "Staggered fade-up (y: 20 -> 0, opacity: 0 -> 1) for all grid items.",
+    "hover": "Scale up (1.02) + Shadow Deepen for cards.",
+    "scroll": "Parallax effect on Hero images.",
+    "marquee": "Slow moving list of 'Trusted by' or 'Featured In' logos using react-fast-marquee."
+  },
+  "images": {
+    "hero_main": {
+      "url": "https://images.unsplash.com/photo-1769117438403-4d22358c8132",
+      "alt": "Boy playing with golden retriever puppy",
+      "position": "Hero Section Background"
+    },
+    "hero_emotional": {
+      "url": "https://images.unsplash.com/photo-1556959075-11943fccf5c9",
+      "alt": "Child hugging white dog emotionally",
+      "position": "About Us / Story Section"
+    },
+    "category_lifestyle": {
+      "url": "https://images.unsplash.com/photo-1681392067024-1223e4f3454f",
+      "alt": "Boy standing in grass with dog",
+      "position": "Collection Banner (Kids & Dogs)"
+    },
+    "product_treats": {
+      "url": "https://images.unsplash.com/photo-1749397947099-b183475bd5a4",
+      "alt": "Yorkshire terrier with treats",
+      "position": "Product Card / Best Sellers"
+    },
+    "product_accessory": {
+      "url": "https://images.unsplash.com/photo-1592260368948-7789d2480b5a",
+      "alt": "Dog with premium leash",
+      "position": "Accessories Category"
+    }
+  },
+  "tech_stack_instructions": {
+    "framework": "React + Tailwind CSS",
+    "ui_library": "Shadcn/UI (Use for Dialogs, Sheets, Dropdowns, Accordions)",
+    "icons": "lucide-react",
+    "state_management": "React Context or simple Props",
+    "routing": "react-router-dom"
+  },
+  "instructions_to_main_agent": [
+    "1. Setup global CSS variables for the 'Cream/Terracotta' palette immediately.",
+    "2. Install 'Fraunces' and 'Manrope' fonts via Google Fonts.",
+    "3. Build the 'Hero' section first using the 'hero_main' image. It must feel emotional.",
+    "4. Create a reusable 'ProductCard' component that is clean and minimal.",
+    "5. Use 'BentoGrid' layout for the Categories section.",
+    "6. Ensure all interactive elements have data-testid attributes.",
+    "7. Do not use 'Shopify Liquid' code. Build this as a React Frontend that *looks* like a headless Shopify store."
+  ],
+  "UNIVERSAL_GUIDELINES": [
+    "Avoid 'AI Slop': Do not use generic centered layouts. Use asymmetry.",
+    "Mobile First: Ensure all grids collapse to 1 column on mobile.",
+    "Accessibility: Ensure text contrast ratios are met (Cream bg + Charcoal text is safe).",
+    "Performance: Lazy load images below the fold."
+  ]
+}

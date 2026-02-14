@@ -135,7 +135,7 @@ const ContactPage = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold mb-1">Email</h4>
-                  <p className="text-[hsl(var(--foreground-secondary))]">hello@kidzo.club</p>
+                  <p className="text-[hsl(var(--foreground-secondary))]">support@kidzo.club</p>
                 </div>
               </div>
 
@@ -145,7 +145,7 @@ const ContactPage = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold mb-1">Phone</h4>
-                  <p className="text-[hsl(var(--foreground-secondary))]">+1 (555) 123-4567</p>
+                  <p className="text-[hsl(var(--foreground-secondary))]">+91 (India)</p>
                 </div>
               </div>
 
@@ -155,7 +155,7 @@ const ContactPage = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold mb-1">Address</h4>
-                  <p className="text-[hsl(var(--foreground-secondary))]">123 Premium Street, New York, NY 10001</p>
+                  <p className="text-[hsl(var(--foreground-secondary))]">India</p>
                 </div>
               </div>
             </div>

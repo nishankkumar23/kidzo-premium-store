@@ -1,0 +1,58 @@
+# Kidzo Premium Store - Full Stack Application
+
+## 🎨 Premium eCommerce Platform
+
+A beautiful, modern eCommerce platform for Kidzo - featuring premium design, React frontend, and FastAPI backend.
+
+### ✨ Features
+
+- 🎨 Premium soft organic luxury design
+- 📱 Fully responsive mobile-first design
+- 🛒 Complete eCommerce functionality
+- 🚀 Fast and performant
+- 🔒 Secure backend API
+- 📊 MongoDB database
+- 💳 Payment integration ready
+
+### 🏗️ Tech Stack
+
+**Frontend:**
+- React 18
+- Tailwind CSS
+- Shadcn UI
+- React Router
+
+**Backend:**
+- FastAPI (Python)
+- MongoDB
+- Pydantic
+- Uvicorn
+
+### 📦 Project Structure
+
+```
+kidzo-premium-store/
+├── frontend/          # React application
+├── backend/           # FastAPI application
+├── docs/             # Documentation
+└── README.md         # This file
+```
+
+### 🚀 Quick Start
+
+See detailed setup instructions in:
+- `README_COMPLETE.md` - Full documentation
+- `frontend/README.md` - Frontend setup
+- `backend/README.md` - Backend setup
+
+### 📄 License
+
+MIT
+
+### 🌐 Live Demo
+
+Visit: [kidzo.club](https://kidzo.club)
+
+---
+
+**Built with ❤️ for Kidzo Premium Store**

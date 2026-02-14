@@ -85,7 +85,7 @@ const CollectionPage = () => {
                 </h3>
                 <div className="flex items-center justify-between mt-4">
                   <span className="text-xl font-semibold text-[hsl(var(--accent-primary))]">
-                    ${product.price}
+                    ₹{product.price}
                   </span>
                   <Button
                     size="sm"

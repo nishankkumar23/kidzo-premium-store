@@ -47,7 +47,7 @@ const ProductCard = ({ product }) => {
           <div>
             {product.originalPrice && (
               <span className="text-sm text-[hsl(var(--foreground-muted))] line-through mr-2">
-                ${product.originalPrice}
+                ₹{product.originalPrice}
               </span>
             )}
             <span className="text-xl font-semibold text-[hsl(var(--accent-primary))]">

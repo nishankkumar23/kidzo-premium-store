@@ -339,10 +339,14 @@ const Homepage = () => {
             </h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[1, 2, 3].map((i) => (
+            {[
+              { name: 'Priya S.', location: 'Mumbai, India', text: 'The Anti-Itch shampoo is amazing! My dog's skin issues have improved dramatically. Highly recommended!' },
+              { name: 'Rajesh K.', location: 'Delhi, India', text: 'Quality products at great prices. My kids love playing with our dog, and I feel safe knowing we use Kidzo products.' },
+              { name: 'Ananya M.', location: 'Bangalore, India', text: 'Finally found a brand that cares about both pets and kids. The shampoo works wonders and smells great!' }
+            ].map((testimonial, i) => (
               <div
                 key={i}
-                data-testid={`testimonial-${i}`}
+                data-testid={`testimonial-${i + 1}`}
                 className="bg-white rounded-2xl p-8 shadow-soft"
               >
                 <div className="flex items-center mb-4">
@@ -353,13 +357,13 @@ const Homepage = () => {
                   ))}
                 </div>
                 <p className="text-[hsl(var(--foreground-secondary))] mb-6 leading-relaxed">
-                  "The quality of Kidzo products is outstanding. My son and our dog both love their matching accessories!"
+                  "{testimonial.text}"
                 </p>
                 <div className="flex items-center">
                   <div className="w-12 h-12 rounded-full bg-[hsl(var(--accent-primary))]/20 mr-4"></div>
                   <div>
-                    <p className="font-semibold">Sarah M.</p>
-                    <p className="text-sm text-[hsl(var(--foreground-muted))]">London, UK</p>
+                    <p className="font-semibold">{testimonial.name}</p>
+                    <p className="text-sm text-[hsl(var(--foreground-muted))]">{testimonial.location}</p>
                   </div>
                 </div>
               </div>

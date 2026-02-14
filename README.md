@@ -81,7 +81,7 @@ yarn start
 
 ### 🌐 Live Demo
 
-- **React Prototype:** [View Demo](https://kidzo-new-store.preview.emergentagent.com)
+- **React Prototype:** [View Demo](https://kidzo-preview.preview.emergentagent.com)
 - **Production Site:** [kidzo.club](https://kidzo.club)
 
 ### 📸 Screenshots

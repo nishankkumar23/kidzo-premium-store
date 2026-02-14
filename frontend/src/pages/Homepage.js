@@ -71,35 +71,38 @@ const Homepage = () => {
   const featuredProducts = [
     {
       id: 1,
-      name: 'Organic Dog Shampoo',
+      name: 'Anti-Itch Dog Shampoo - Ditch to Itch 300ml',
       category: 'Dogs',
-      price: 29.99,
-      originalPrice: 39.99,
-      image: 'https://images.unsplash.com/photo-1749397947099-b183475bd5a4',
+      price: 499,
+      originalPrice: 599,
+      image: 'https://kidzo.club/cdn/shop/files/5272161821.jpg',
       badge: 'Best Seller'
     },
     {
       id: 2,
-      name: 'Premium Dog Leash',
+      name: 'Anti-Itch Dog Shampoo - Pack of 2',
       category: 'Dogs',
-      price: 34.99,
-      image: 'https://images.unsplash.com/photo-1592260368948-7789d2480b5a'
+      price: 899,
+      originalPrice: 1099,
+      image: 'https://kidzo.club/cdn/shop/files/4570789678.jpg',
+      badge: 'Value Pack'
     },
     {
       id: 3,
-      name: 'Kids Safety Harness',
-      category: 'Kids',
-      price: 44.99,
-      image: 'https://images.unsplash.com/photo-1556959075-11943fccf5c9',
+      name: 'Premium Dog Care Kit',
+      category: 'Dogs',
+      price: 1299,
+      image: 'https://images.unsplash.com/photo-1592260368948-7789d2480b5a',
       badge: 'New'
     },
     {
       id: 4,
-      name: 'Matching Collar Set',
+      name: 'Kids & Pets Safety Bundle',
       category: 'Dogs & Kids',
-      price: 54.99,
-      originalPrice: 69.99,
-      image: 'https://images.unsplash.com/photo-1681392067024-1223e4f3454f'
+      price: 1599,
+      originalPrice: 1899,
+      image: 'https://images.unsplash.com/photo-1681392067024-1223e4f3454f',
+      badge: 'Bundle'
     }
   ];
 

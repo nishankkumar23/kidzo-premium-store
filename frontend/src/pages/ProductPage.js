@@ -12,25 +12,26 @@ const ProductPage = () => {
 
   const product = {
     id,
-    name: 'Premium Organic Dog Shampoo',
-    price: 29.99,
-    originalPrice: 39.99,
+    name: 'Anti-Itch Dog Shampoo - Ditch to Itch 300ml',
+    price: 499,
+    originalPrice: 599,
     rating: 4.8,
     reviews: 127,
-    description: 'Our premium organic dog shampoo is specially formulated with natural ingredients to keep your dog\'s coat healthy, shiny, and smelling fresh.',
-    image: 'https://images.unsplash.com/photo-1749397947099-b183475bd5a4',
+    description: 'Premium anti-itch dog shampoo specially formulated to provide relief from itching and irritation. Made with natural ingredients, this gentle formula is perfect for dogs with sensitive skin. The 300ml bottle provides long-lasting care for your furry friend.',
+    image: 'https://kidzo.club/cdn/shop/files/5272161821.jpg',
     images: [
-      'https://images.unsplash.com/photo-1749397947099-b183475bd5a4',
-      'https://images.unsplash.com/photo-1592260368948-7789d2480b5a',
-      'https://images.unsplash.com/photo-1681392067024-1223e4f3454f'
+      'https://kidzo.club/cdn/shop/files/5272161821.jpg',
+      'https://kidzo.club/cdn/shop/files/4570789678.jpg',
+      'https://images.unsplash.com/photo-1592260368948-7789d2480b5a'
     ],
-    sizes: ['Small', 'Medium', 'Large'],
+    sizes: ['300ml', '500ml', '1L'],
     benefits: [
-      'Made with 100% organic ingredients',
-      'pH balanced for sensitive skin',
-      'Free from harsh chemicals and sulfates',
-      'Gentle formula suitable for all breeds',
-      'Long-lasting fresh scent'
+      'Provides instant relief from itching and irritation',
+      'Made with natural and safe ingredients',
+      'pH balanced formula for sensitive skin',
+      'Gentle enough for regular use',
+      'Helps maintain healthy coat and skin',
+      'Free from harsh chemicals and parabens'
     ]
   };
 

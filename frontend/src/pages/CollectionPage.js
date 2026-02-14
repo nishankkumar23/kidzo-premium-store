@@ -10,11 +10,11 @@ const CollectionPage = () => {
 
   const products = Array.from({ length: 8 }, (_, i) => ({
     id: i + 1,
-    name: `${category === 'dogs' ? 'Dog' : 'Kid'} Product ${i + 1}`,
+    name: `${category === 'dogs' ? 'Dog Care' : 'Kids Safety'} Product ${i + 1}`,
     category: category,
-    price: 29.99 + i * 5,
+    price: 499 + i * 100,
     image: category === 'dogs' 
-      ? 'https://images.unsplash.com/photo-1749397947099-b183475bd5a4'
+      ? 'https://kidzo.club/cdn/shop/files/5272161821.jpg'
       : 'https://images.unsplash.com/photo-1556959075-11943fccf5c9'
   }));
 

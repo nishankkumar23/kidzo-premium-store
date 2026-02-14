@@ -182,7 +182,7 @@ const ProductPage = () => {
               size="lg"
               className="w-full rounded-full bg-[hsl(var(--accent-primary))] hover:bg-[hsl(var(--accent-primary))]/90 text-white py-6 text-lg font-semibold mb-6"
             >
-              Add to Cart - ${(product.price * quantity).toFixed(2)}
+              Add to Cart - ₹{(product.price * quantity).toFixed(0)}
             </Button>
 
             {/* Trust Badges */}

@@ -340,7 +340,7 @@ const Homepage = () => {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { name: 'Priya S.', location: 'Mumbai, India', text: 'The Anti-Itch shampoo is amazing! My dog's skin issues have improved dramatically. Highly recommended!' },
+              { name: 'Priya S.', location: 'Mumbai, India', text: 'The Anti-Itch shampoo is amazing! My dog\'s skin issues have improved dramatically. Highly recommended!' },
               { name: 'Rajesh K.', location: 'Delhi, India', text: 'Quality products at great prices. My kids love playing with our dog, and I feel safe knowing we use Kidzo products.' },
               { name: 'Ananya M.', location: 'Bangalore, India', text: 'Finally found a brand that cares about both pets and kids. The shampoo works wonders and smells great!' }
             ].map((testimonial, i) => (

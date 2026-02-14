@@ -1,15 +1,13 @@
 {
-  "installCommand": "cd frontend && yarn install",
-  "buildCommand": "cd frontend && yarn build",
-  "outputDirectory": "frontend/build",
+  "rootDirectory": "frontend",
   "framework": null,
-  "routes": [
+  "buildCommand": "yarn build",
+  "outputDirectory": "build",
+  "installCommand": "yarn install",
+  "rewrites": [
     {
-      "handle": "filesystem"
-    },
-    {
-      "src": "/(.*)",
-      "dest": "/index.html"
+      "source": "/((?!static|_redirects|asset-manifest.json|favicon.ico).*)",
+      "destination": "/index.html"
     }
   ]
 }

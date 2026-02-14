@@ -51,7 +51,7 @@ const ProductCard = ({ product }) => {
               </span>
             )}
             <span className="text-xl font-semibold text-[hsl(var(--accent-primary))]">
-              ${product.price}
+              ₹{product.price}
             </span>
           </div>
           <Button

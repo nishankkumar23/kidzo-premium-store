@@ -98,11 +98,11 @@ const ProductPage = () => {
                   data-testid="product-price"
                   className="text-3xl font-bold text-[hsl(var(--accent-primary))]"
                 >
-                  ${product.price}
+                  ₹{product.price}
                 </span>
                 {product.originalPrice && (
                   <span className="text-xl text-[hsl(var(--foreground-muted))] line-through">
-                    ${product.originalPrice}
+                    ₹{product.originalPrice}
                   </span>
                 )}
               </div>

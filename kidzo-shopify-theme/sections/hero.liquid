@@ -1,0 +1,139 @@
+{%- comment -%}
+============================================
+HERO SECTION - Shopify Liquid Template
+============================================
+This is the Shopify Liquid version of the hero section.
+To use: Copy to your Shopify theme's sections folder.
+{%- endcomment -%}
+
+{%- style -%}
+  #shopify-section-{{ section.id }} {
+    --hero-height: {{ section.settings.height }}vh;
+  }
+{%- endstyle -%}
+
+<section 
+  id="hero-{{ section.id }}" 
+  class="relative flex items-center overflow-hidden"
+  style="height: var(--hero-height, 90vh); min-height: 600px;"
+>
+  {%- if section.settings.image != blank -%}
+    <div class="absolute inset-0 z-0">
+      {{ section.settings.image | image_url: width: 1920 | image_tag:
+        loading: 'eager',
+        class: 'w-full h-full object-cover'
+      }}
+      <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/30 to-transparent"></div>
+    </div>
+  {%- endif -%}
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 w-full">
+    <div class="max-w-xl">
+      {%- if section.settings.subtitle != blank -%}
+        <p class="text-accent text-sm uppercase tracking-[0.3em] mb-4 font-medium">
+          {{ section.settings.subtitle }}
+        </p>
+      {%- endif -%}
+      
+      {%- if section.settings.heading != blank -%}
+        <h1 class="text-5xl md:text-6xl lg:text-7xl font-serif font-semibold text-white leading-tight mb-6">
+          {{ section.settings.heading }}
+        </h1>
+      {%- endif -%}
+      
+      {%- if section.settings.text != blank -%}
+        <p class="text-lg text-white/85 mb-10 leading-relaxed max-w-md">
+          {{ section.settings.text }}
+        </p>
+      {%- endif -%}
+      
+      <div class="flex flex-col sm:flex-row gap-4">
+        {%- if section.settings.button_label != blank -%}
+          <a href="{{ section.settings.button_link }}" class="btn-primary">
+            {{ section.settings.button_label }}
+            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+        {%- endif -%}
+        
+        {%- if section.settings.secondary_button_label != blank -%}
+          <a href="{{ section.settings.secondary_button_link }}" class="btn-secondary-light">
+            {{ section.settings.secondary_button_label }}
+          </a>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero Banner",
+  "tag": "section",
+  "class": "hero-section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Background Image"
+    },
+    {
+      "type": "range",
+      "id": "height",
+      "min": 50,
+      "max": 100,
+      "step": 5,
+      "unit": "vh",
+      "label": "Section Height",
+      "default": 90
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Premium Quality for Your Loved Ones"
+    },
+    {
+      "type": "textarea",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Because they're both family"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Description",
+      "default": "Discover thoughtfully crafted products for dogs and kids – designed with love, safety, and premium quality in mind."
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button Label",
+      "default": "Shop Now"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link"
+    },
+    {
+      "type": "text",
+      "id": "secondary_button_label",
+      "label": "Secondary Button Label",
+      "default": "Our Story"
+    },
+    {
+      "type": "url",
+      "id": "secondary_button_link",
+      "label": "Secondary Button Link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero Banner",
+      "category": "Hero"
+    }
+  ]
+}
+{% endschema %}

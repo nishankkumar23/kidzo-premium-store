@@ -34,13 +34,13 @@ const AboutPage = () => {
             Because they're both family
           </h2>
           <p className="text-lg text-[hsl(var(--foreground-secondary))] leading-relaxed mb-6">
-            Kidzo was born from a simple belief: dogs and children both deserve the same level of care, quality, and love. As parents and pet owners ourselves, we understand the joy and responsibility that comes with raising both.
+            At Kidzo, we believe that both kids and dogs deserve the same level of care, quality, and love. We understand the special bond between children and their furry companions, and we're here to support that beautiful relationship.
           </p>
           <p className="text-lg text-[hsl(var(--foreground-secondary))] leading-relaxed mb-6">
-            We noticed a gap in the market – it was hard to find premium, safe, and thoughtfully designed products that catered to both kids and dogs with equal attention to quality. So we decided to create Kidzo.
+            Starting with our premium Anti-Itch Dog Shampoo, we're committed to providing safe, effective, and high-quality products for your beloved pets. Each product is carefully formulated with natural ingredients and tested to ensure the best care for your furry family members.
           </p>
           <p className="text-lg text-[hsl(var(--foreground-secondary))] leading-relaxed mb-6">
-            Every product in our collection is carefully selected from trusted brands worldwide. We test everything for safety, quality, and functionality. From organic dog shampoos to child-safe accessories, each item meets our strict standards.
+            Kidzo is built on the foundation of trust, quality, and the deep understanding that pets are family. We're constantly expanding our range to bring you more premium products that both kids and dogs can enjoy safely together.
           </p>
         </div>
       </section>

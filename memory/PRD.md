@@ -67,6 +67,13 @@ Build a premium Shopify store for Kidzo (kidzo.club) from scratch. The brand foc
 - [x] GitHub integration completed
 - [x] Vercel deployment configuration fixed
 
+### February 2025
+- [x] Created standalone Shopify theme (`/app/kidzo-shopify-theme/`)
+- [x] Production-ready HTML/CSS/JS theme with all sections
+- [x] Shopify Liquid templates for hero and products sections
+- [x] Reusable JS components for product cards and testimonials
+- [x] Fixed Vercel 404 with proper `vercel.json` configuration
+
 ### Vercel Fix (Latest)
 - Fixed 404 error by configuring `rootDirectory: "frontend"` in vercel.json
 - Build verified successful locally

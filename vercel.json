@@ -1,4 +1,5 @@
 {
+  "version": 2,
   "rootDirectory": "frontend",
   "framework": null,
   "buildCommand": "yarn build",
@@ -6,7 +7,7 @@
   "installCommand": "yarn install",
   "rewrites": [
     {
-      "source": "/((?!static|_redirects|asset-manifest.json|favicon.ico).*)",
+      "source": "/((?!static|_redirects|asset-manifest.json|favicon.ico|manifest.json).*)",
       "destination": "/index.html"
     }
   ]
